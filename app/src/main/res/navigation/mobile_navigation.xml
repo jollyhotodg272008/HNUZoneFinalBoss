@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/mobile_navigation"
+    app:startDestination="@+id/navigation_home">
+
+    <!-- These paths now use your exact package name -->
+    <fragment
+        android:id="@+id/navigation_home"
+        android:name="com.example.hnuzonefinalboss.HomeFragment"
+        android:label="@string/title_home"
+        tools:layout="@layout/fragment_home" />
+
+    <fragment
+        android:id="@+id/navigation_360_view"
+        android:name="com.example.hnuzonefinalboss.Fragment360View"
+        android:label="@string/title_360_view"
+        tools:layout="@layout/fragment_360_view" />
+
+    <fragment
+        android:id="@+id/navigation_navigation_map"
+        android:name="com.example.hnuzonefinalboss.NavigationMapFragment"
+        android:label="@string/title_navigation_map"
+        tools:layout="@layout/fragment_navigation_map" />
+</navigation>

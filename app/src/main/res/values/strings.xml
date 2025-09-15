@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">HNUZone</string>
+    <string name="title_home">Home</string>
+    <string name="title_360_view">360 View</string>
+    <string name="title_navigation_map">Map</string>
+    <!-- TODO: Remove or change this placeholder text -->
+    <string name="hello_blank_fragment">Hello blank fragment</string>
+</resources>
