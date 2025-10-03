@@ -5,22 +5,43 @@
     android:id="@+id/mobile_navigation"
     app:startDestination="@+id/navigation_home">
 
-    <!-- These paths now use your exact package name -->
-    <fragment
-        android:id="@+id/navigation_home"
-        android:name="com.example.hnuzonefinalboss.HomeFragment"
-        android:label="@string/title_home"
-        tools:layout="@layout/fragment_home" />
-
-    <fragment
-        android:id="@+id/navigation_360_view"
-        android:name="com.example.hnuzonefinalboss.Fragment360View"
-        android:label="@string/title_360_view"
-        tools:layout="@layout/fragment_360_view" />
-
     <fragment
         android:id="@+id/navigation_navigation_map"
         android:name="com.example.hnuzonefinalboss.NavigationMapFragment"
         android:label="@string/title_navigation_map"
         tools:layout="@layout/fragment_navigation_map" />
+
+    <fragment
+        android:id="@+id/navigation_streetview"
+        android:name="com.example.hnuzonefinalboss.streetviewFragment"
+        android:label="@string/title_streetview"
+        tools:layout="@layout/fragment_navigation_map" />
+    <fragment
+        android:id="@+id/navigation_home"
+        android:name="com.example.hnuzonefinalboss.HomeFragment"
+        android:label="@string/title_home"
+        tools:layout="@layout/fragment_home">
+            <action
+                android:id="@+id/action_navigation_home_to_navigation_navigation_map"
+                app:destination="@id/navigation_navigation_map" />
+            <action
+                android:id="@+id/action_navigation_home_to_navigation_streetview"
+                app:destination="@id/navigation_streetview" />
+            <action
+                android:id="@+id/action_navigation_home_to_navigation_info2"
+                app:destination="@id/directoryFragment" />
+        <action
+            android:id="@+id/action_navigation_home_to_directoryFragment"
+            app:destination="@id/directoryFragment" />
+    </fragment>
+    <fragment
+        android:id="@+id/directoryFragment"
+        android:name="com.example.hnuzonefinalboss.ui.directory.DirectoryFragment"
+        android:label="fragment_directory"
+        tools:layout="@layout/fragment_directory" >
+        <action
+            android:id="@+id/action_directoryFragment_to_placeholderDetailFragment"
+            app:destination="@id/placeholderDetailFragment" />
+    </fragment>
+    <fragment android:id="@+id/placeholderDetailFragment" />
 </navigation>

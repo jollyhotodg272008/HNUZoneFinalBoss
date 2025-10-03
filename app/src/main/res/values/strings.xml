@@ -1,8 +1,16 @@
 <resources>
     <string name="app_name">HNUZone</string>
     <string name="title_home">Home</string>
-    <string name="title_360_view">360 View</string>
     <string name="title_navigation_map">Map</string>
-    <!-- TODO: Remove or change this placeholder text -->
+    <string name="title_streetview">360</string>
+    <string name="title_info">Info</string>
+    <string name="hnu_logo">HNU Logo</string>
+    <string name="welcome_text">Welcome to HNUZone</string>
     <string name="hello_blank_fragment">Hello blank fragment</string>
+    <string name="app_title_hnu_zone">HNU Zone</string>
+    <string name="school_background_image_desc">HNU Administration Building background</string>
+    <string name="button_map_text_canva">MAP</string>
+    <string name="button_street_view_text_canva">STREETVIEW</string>
+    <string name="button_info_text_canva">INFO</string>
+    <string name="jhs">Junior Highschool</string>
 </resources>

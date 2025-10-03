@@ -2,45 +2,135 @@
 <androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
     xmlns:app="http://schemas.android.com/apk/res-auto"
     xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/homefragment"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
-    android:padding="16dp"
     tools:context=".HomeFragment">
 
+    <!-- Background Image -->
     <ImageView
-        android:id="@+id/hnu_logo"
-        android:layout_width="150dp"
-        android:layout_height="150dp"
+        android:id="@+id/image_school_background"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:contentDescription="@string/school_background_image_desc"
+        android:scaleType="centerCrop"
+        android:src="@drawable/hnu_campus"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <!-- Application Title -->
+    <TextView
+        android:id="@+id/text_app_name_header"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
         android:layout_marginTop="64dp"
-        android:src="@drawable/hnu_logo"
+        android:shadowColor="#80000000"
+        android:shadowDx="1"
+        android:shadowDy="1"
+        android:shadowRadius="2"
+        android:text="@string/app_title_hnu_zone"
+        android:textColor="@android:color/white"
+        android:textSize="48sp"
+        android:textStyle="bold"
+        app:layout_constraintBottom_toTopOf="@+id/navigation_buttons_container"
         app:layout_constraintEnd_toEndOf="parent"
         app:layout_constraintStart_toStartOf="parent"
         app:layout_constraintTop_toTopOf="parent"
-        android:contentDescription="Holy Name University Logo" />
+        app:layout_constraintVertical_bias="0.3"
+        app:layout_constraintVertical_chainStyle="packed" />
 
-    <TextView
-        android:id="@+id/welcome_text"
+    <!-- Navigation Buttons Container (Vertical) -->
+    <LinearLayout
+        android:id="@+id/navigation_buttons_container"
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
-        android:layout_marginTop="32dp"
-        android:text="Welcome to HNUZone!"
-        android:textSize="24sp"
-        android:textStyle="bold"
-        android:textColor="@android:color/black"
+        android:gravity="center_horizontal"
+        android:orientation="vertical"
+        android:padding="16dp"
+        app:layout_constraintBottom_toBottomOf="parent"
         app:layout_constraintEnd_toEndOf="parent"
         app:layout_constraintStart_toStartOf="parent"
-        app:layout_constraintTop_toBottomOf="@id/hnu_logo" />
+        app:layout_constraintTop_toBottomOf="@id/text_app_name_header"
+        app:layout_constraintVertical_bias="0.2">
 
-    <TextView
-        android:id="@+id/description_text"
-        android:layout_width="0dp"
-        android:layout_height="wrap_content"
-        android:layout_marginTop="16dp"
-        android:text="Your ultimate guide to Holy Name University. Explore the campus with 360-degree views and navigate with real-time GPS."
-        android:textAlignment="center"
-        android:textSize="16sp"
-        app:layout_constraintEnd_toEndOf="parent"
-        app:layout_constraintStart_toStartOf="parent"
-        app:layout_constraintTop_toBottomOf="@id/welcome_text" />
+        <!-- Button 1: Map -->
+        <com.google.android.material.card.MaterialCardView
+            android:id="@+id/card_map"
+            android:layout_width="150dp"
+            android:layout_height="150dp"
+            android:layout_marginBottom="24dp"
+            app:cardBackgroundColor="@android:color/white"
+            app:cardCornerRadius="16dp"
+            app:cardElevation="4dp">
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/button_map"
+                style="?attr/materialButtonOutlinedStyle"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:text="@string/button_map_text_canva"
+                android:textColor="@color/your_icon_text_color_on_white_bg"
+                app:icon="@drawable/ic_map_primary_48"
+                app:iconGravity="textTop"
+                app:iconPadding="8dp"
+                app:iconSize="64dp"
+                app:iconTint="@color/your_icon_text_color_on_white_bg"
+                app:rippleColor="#33000000"
+                app:strokeColor="@android:color/transparent" />
+        </com.google.android.material.card.MaterialCardView>
+
+        <!-- Button 2: Street View -->
+        <com.google.android.material.card.MaterialCardView
+            android:id="@+id/card_street_view"
+            android:layout_width="150dp"
+            android:layout_height="150dp"
+            android:layout_marginBottom="24dp"
+            app:cardBackgroundColor="@android:color/white"
+            app:cardCornerRadius="16dp"
+            app:cardElevation="4dp">
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/button_street_view"
+                style="?attr/materialButtonOutlinedStyle"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:text="@string/button_street_view_text_canva"
+                android:textColor="@color/your_icon_text_color_on_white_bg"
+                app:icon="@drawable/ic_street_view_primary_48"
+                app:iconGravity="textTop"
+                app:iconPadding="8dp"
+                app:iconSize="64dp"
+                app:iconTint="@color/your_icon_text_color_on_white_bg"
+                app:rippleColor="#33000000"
+                app:strokeColor="@android:color/transparent" />
+        </com.google.android.material.card.MaterialCardView>
+
+        <!-- Button 3: Info -->
+        <com.google.android.material.card.MaterialCardView
+            android:id="@+id/card_info"
+            android:layout_width="150dp"
+            android:layout_height="150dp"
+            app:cardBackgroundColor="@android:color/white"
+            app:cardCornerRadius="16dp"
+            app:cardElevation="4dp">
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/button_info"
+                style="?attr/materialButtonOutlinedStyle"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:text="@string/button_info_text_canva"
+                android:textColor="@color/your_icon_text_color_on_white_bg"
+                app:icon="@drawable/ic_info_primary_48"
+                app:iconGravity="textTop"
+                app:iconPadding="8dp"
+                app:iconSize="64dp"
+                app:iconTint="@color/your_icon_text_color_on_white_bg"
+                app:rippleColor="#33000000"
+                app:strokeColor="@android:color/transparent" />
+        </com.google.android.material.card.MaterialCardView>
+    </LinearLayout>
 
 </androidx.constraintlayout.widget.ConstraintLayout>

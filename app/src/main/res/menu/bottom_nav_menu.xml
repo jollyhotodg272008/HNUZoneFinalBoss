@@ -1,15 +1,21 @@
 <?xml version="1.0" encoding="utf-8"?>
-<menu xmlns:android="http://schemas.android.com/apk/res/android">
+<menu xmlns:tools="http://schemas.android.com/tools"
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    tools:ignore="ExtraText">
     <item
         android:id="@+id/navigation_home"
         android:icon="@drawable/ic_home_black_24dp"
         android:title="@string/title_home" />
     <item
-        android:id="@+id/navigation_360_view"
-        android:icon="@drawable/ic_visibility_black_24dp"
-        android:title="@string/title_360_view" />
-    <item
         android:id="@+id/navigation_navigation_map"
-        android:icon="@drawable/ic_map_black_24dp"
+        android:icon="@drawable/noun_destination_8091259"
         android:title="@string/title_navigation_map" />
+    <item
+        android:id="@+id/navigation_streetview"
+        android:icon="@drawable/noun_360_3993534"
+        android:title="@string/title_streetview" />
+    <item
+        android:id="@+id/action_navigation_home_to_directoryFragment"
+        android:icon="@drawable/noun_info_223370"
+        android:title="@string/title_info" />
 </menu>
